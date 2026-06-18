@@ -1,0 +1,17 @@
+{
+  "logFile": "C:\\dev\\tmp\\filedeleter.log",
+  "locations": [
+    {
+      "path": "C:\\dev\\tmp\\oversikt_brukere",
+      "fileTypes": ["*.csv", "*.tmp"],
+      "olderThanDays": 100,
+      "recursive": true
+    },
+    {
+      "path": "C:\\dev\\tmp\\test_fileDeleter",
+      "fileTypes": ["*.log", "*.json"],
+      "olderThanDays": 500,
+      "recursive": true
+    }
+  ]
+}
